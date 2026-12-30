@@ -4,7 +4,7 @@
 
 
 
-BURADAN BASLA: Ibn Mece - 7-ci fəsil: səh 19
+BURADAN BASLA: Ibn Mece - 10-cu fəsilden: səh 27
 
 YÜKLƏNƏN KİTABLAR:
 1-
