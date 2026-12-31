@@ -4,7 +4,9 @@
 
 
 
-BURADAN BASLA: Ibn Mece - 10-cu fəsilden: səh 27
+BURADAN BASLA: Ibn Mece - 11-ci fəsil: səh 33 sonu
 
-YÜKLƏNƏN KİTABLAR:
-1-
+APİYƏ YÜKLƏNƏN KİTABLAR:
+
+1-İmam Nəvəvi 40 hədis kitabı
+2- 
